@@ -1,0 +1,16 @@
+[
+  { "date": "2026/09/18", "text": "Presentation at ICSME 2026: \"Domain-Driven Design in Practice: A Mining Study of Maintenance and Evolution in Open-Source Repositories\"." },
+  { "date": "2026/09/18", "text": "Presentation at ICSME 2026: \"Two-Level vs. Multi-Level Modelling: An Empirical Study of Cascading Maintenance Burden\"." },
+  { "date": "2026/07/07", "text": "Presentation at FSE 2026: \"Round-trip Engineering for Tactical DDD: A Constraint-Based Vision for the Masses\"." },
+  { "date": "2026/07/01", "text": "Presentation at ECMFA 2026: \"Leveraging LLMs for Grammar Adaptation: A Study on Metamodel-Grammar Co-Evolution\"." },
+  { "date": "2026/06/30", "text": "Best Paper Award at ECMFA'26: \"LLM4MTLs: Automated Generation and Empirical Evaluation of Model Transformation Languages\"." },
+  { "date": "2025/12/09", "text": "Provided a guest lecture \"Software Repository Mining in Empirical Software Engineering\" for the course \"Empirical Software Engineering\" at KIT." },
+  { "date": "2025/10/15", "text": "Successfully defended my Doctoral dissertation at the University of Gothenburg." },
+  { "date": "2025/10/01", "text": "Joined Karlsruhe Institute of Technology (KIT) as a Post-Doctoral Researcher." },
+  { "date": "2025/06/10", "text": "Presentation at the First Large Language Models for Software Engineering Workshop (LLM4SE 2025)." },
+  { "date": "2024/08/29", "text": "Presentation at the 50th Euromicro Conference Series on Software Engineering and Advanced Applications (SEAA 2024)." },
+  { "date": "2023/11/29", "text": "Passed the Licentiate thesis defense." },
+  { "date": "2023/10/23", "text": "Presentation at the 16th ACM SIGPLAN International Conference on Software Language Engineering (SLE 2023)" },
+  { "date": "2023/02/20", "text": "Presentation at the 11th International Conference on Model-Based Software and Systems Engineering (MODELSWARD 2023)" },
+  { "date": "2020/09/01", "text": "Joined the CSE department at the University of Gothenburg and Chalmers University of Technology as a Ph.D. student." }
+]

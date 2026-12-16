@@ -1,0 +1,229 @@
+[
+  {
+    "year": 2026,
+    "tag": "FSE'26",
+    "authors": ["Weixing Zhang", "Mario Herb", "Martin Armbruster", "Bowen Jiang", "Marcel Vielsack", "Anne Koziolek"],
+    "title": "Round-trip Engineering for Tactical DDD: A Constraint-Based Vision for the Masses",
+    "url": "papers/2026-fse-vision.html",
+    "venue": "The ACM International Conference on the Foundations of Software Engineering",
+    "color": "red",
+    "pdf": "papers/2026-fse-vision.pdf"
+  },
+  {
+    "year": 2026,
+    "tag": "EMSE 2026",
+    "authors": ["Weixing Zhang", "Bowen Jiang*", "Yuhong Fu*", "Haowei Cheng", "Maximilian Hummel", "Vincenzo Scotti", "Nathan Hagel", "Jialong Li", "Georg Grossmann", "Markus Stumptner", "Regina Hebig", "Daniel Strüber", "Anne Koziolek"],
+    "title": "Large Language Models in Model-Driven Engineering: A Systematic Mapping Study",
+    "url": "papers/2026-llm4mde-sms.html",
+    "venue": "Empirical Software Engineering (EMSE), Accepted, (2026). Soon to be Published",
+    "color": "blue",
+    "pdf": "papers/2026-llm4mde-sms.pdf",
+    "bibtex": "@misc{zhang2026llm4mde,\n  author    = {Zhang, Weixing and Jiang, Bowen and Fu, Yuhong and Cheng, Haowei and Hummel, Maximilian and\n               Scotti, Vincenzo and Hagel, Nathan and Li, Jialong and Grossmann, Georg and Stumptner, Markus and\n               Hebig, Regina and Str{\\\"u}ber, Daniel and Koziolek, Anne},\n  title     = {Large Language Models in Model-Driven Engineering: A Systematic Mapping Study},\n  year      = {2026},\n  url       = {https://publikationen.bibliothek.kit.edu/1000193410},\n  doi       = {10.5445/IR/1000193410},\n  publisher = {Karlsruhe Institute of Technology (KIT)}\n}"
+  },
+  {
+    "year": 2026,
+    "tag": "EMSE 2026",
+    "authors": ["Weixing Zhang", "Regina Hebig", "Daniel Strüber"],
+    "title": "Development and Evolution of Xtext-based DSLs on GitHub: An Empirical Investigation",
+    "url": "https://link.springer.com/article/10.1007/s10664-025-10775-2",
+    "venue": "Empirical Software Engineering (EMSE), Volume 31, article number 48, (2026). Published: 16 December 2025",
+    "color": "blue"
+  },
+  {
+    "year": 2026,
+    "tag": "SoSyM 2026",
+    "authors": ["Weixing Zhang", "Bowen Jiang", "Yuhong Fu", "Anne Koziolek", "Regina Hebig", "Daniel Strüber"],
+    "title": "Leveraging LLMs to support co-evolution between definitions and instances of textual DSLs: A Systematic Evaluation",
+    "url": "https://link.springer.com/article/10.1007/s10270-026-01402-9",
+    "venue": "Software and Systems Modeling (SoSyM), p 1-24, (2026).",
+    "color": "blue"
+  },
+  {
+    "year": 2026,
+    "tag": "ESEM'26",
+    "authors": ["Weixing Zhang", "Regina Hebig", "Daniel Strüber"],
+    "title": "Development and Evolution of Xtext-based DSLs on GitHub: An Empirical Investigation",
+    "url": "https://link.springer.com/article/10.1007/s10664-025-10775-2",
+    "venue": "Empirical Software Engineering International Week 2026 (ESEM) - Journal-First, Accepted, (2026).",
+    "color": "blue"
+  },
+  {
+    "year": 2026,
+    "tag": "ICSME'26",
+    "authors": ["Weixing Zhang", "Bowen Jiang", "Yuhong Fu", "Haowei Cheng", "Mario Herb", "Anne Koziolek"],
+    "title": "Domain-Driven Design in Practice: A Mining Study of Maintenance and Evolution in Open-Source Repositories",
+    "url": "papers/2026-icsme-rr-zhang.html",
+    "venue": "International Conference on Software Maintenance and Evolution (ICSME) - Registered Reports, Accepted, (2026).",
+    "color": "blue",
+    "pdf": "papers/2026-icsme-rr-zhang.pdf"
+  },
+  {
+    "year": 2026,
+    "tag": "ICSME'26",
+    "authors": ["Yuhong Fu", "Weixing Zhang", "Bowen Jiang", "Haowei Cheng", "Georg Grossmann", "Karamjit Kaur", "Matt Selway", "Markus Stumptner"],
+    "title": "Two-Level vs. Multi-Level Modelling: An Empirical Study of Cascading Maintenance Burden",
+    "url": "papers/2026-icsme-rr-fu.html",
+    "venue": "International Conference on Software Maintenance and Evolution (ICSME) - Registered Reports, Accepted, (2026).",
+    "color": "blue",
+    "pdf": "papers/2026-icsme-rr-fu.pdf"
+  },
+  {
+    "year": 2026,
+    "tag": "ECMFA'26",
+    "authors": ["Weixing Zhang", "Bowen Jiang", "Rahul Sharma", "Regina Hebig", "Daniel Strüber"],
+    "title": "Leveraging LLMs for Grammar Adaptation: A Study on Metamodel-Grammar Co-Evolution",
+    "url": "papers/2026-ecmfa-zhang.html",
+    "venue": "The 22nd European Conference on Modelling Foundations and Applications, Volume 25, no. 3 (2026)",
+    "color": "red",
+    "pdf": "papers/2026-ecmfa-zhang.pdf"
+  },
+  {
+    "year": 2026,
+    "tag": "ECMFA'26",
+    "authors": ["Bowen Jiang", "Miriam Boss", "Thomas Weber", "Weixing Zhang", "Mattias Ulbrich", "Anne Koziolek"],
+    "title": "CoCoPath: Concolic Exploration of Consistency-Preserving Paths",
+    "url": "papers/2026-ecmfa-cocopath.html",
+    "venue": "The 22nd European Conference on Modelling Foundations and Applications, Volume 25, no. 3 (2026)",
+    "color": "red",
+    "pdf": "papers/2026_ecmfa_cocopath.pdf"
+  },
+  {
+    "year": 2026,
+    "tag": "ECMFA'26",
+    "authors": ["Bowen Jiang", "Nathan Hagel", "Haowei Cheng", "Benedikt Jutz", "Arne Lange", "Weixing Zhang", "Rahul Sharma", "Ralf Reussner", "Anne Koziolek"],
+    "title": "LLM4MTLs: Automated Generation and Empirical Evaluation of Model Transformation Languages",
+    "url": "papers/2026-ecmfa-llm4mtls.html",
+    "venue": "The 22nd European Conference on Modelling Foundations and Applications, Volume 25, no. 3 (2026)",
+    "color": "red",
+    "pdf": "papers/2026_ecmfa_llm4mtls.pdf"
+  },
+  {
+    "year": 2026,
+    "tag": "PROFES'26",
+    "authors": ["Haowei Cheng", "Milhan Kim", "Bowen Jiang", "Weixing Zhang", "Yuhong Fu", "Duy Truong Vinh Truong", "Thanh Phan Thi Huyen", "Foutse Khomh", "Nobukazu Yoshioka", "Naoyasu Ubayashi", "Hironori Washizaki"],
+    "title": "Does Agent Configuration Matter? An Empirical Study of Process-Level Quality Adaptation in Multi-Agent Requirements Engineering",
+    "url": "papers/2026-PROFES.pdf",
+    "venue": "27th International Conference on Product-Focused Software Process Improvement (2026)",
+    "color": "red"
+  },
+
+  {
+    "year": 2025,
+    "tag": "Ph.D. Thesis 2025",
+    "authors": ["Weixing Zhang"],
+    "title": "Evolution of Textual Domain-Specific Languages in the Context of Model-Driven Engineering",
+    "url": "https://gupea.ub.gu.se/handle/2077/89382",
+    "venue": "[Doctoral Thesis], University of Gothenburg",
+    "color": "blue"
+  },
+  {
+    "year": 2025,
+    "tag": "SoSyM 2025",
+    "authors": ["Wenli Zhang", "Weixing Zhang", "Daniel Strüber", "Regina Hebig"],
+    "title": "An Empirical Study of Manual Abstraction between Class Diagrams and Code of Open Source Systems",
+    "url": "https://link.springer.com/article/10.1007/s10270-025-01289-y",
+    "venue": "Software and Systems Modeling (SoSyM), p. 1-27, 2025",
+    "color": "green"
+  },
+  {
+    "year": 2025,
+    "tag": "LLM4SE'25",
+    "authors": ["Weixing Zhang", "Regina Hebig", "Daniel Strüber"],
+    "title": "Leveraging LLMs to support co-evolution between definitions and instances of textual DSLs",
+    "url": "papers/llm4se_workshop_2025.html",
+    "venue": "First Large Language Models for Software Engineering Workshop (LLM4SE 2025)",
+    "color": "red",
+    "pdf": "papers/2025-llm4se.pdf"
+  },
+
+  {
+    "year": 2024,
+    "tag": "SEAA'24",
+    "authors": ["Weixing Zhang", "Daniel Strüber"],
+    "title": "Tales from 1002 Repositories: Development and Evolution of Xtext-based DSLs on GitHub",
+    "url": "https://ieeexplore.ieee.org/abstract/document/10803460",
+    "venue": "50th Euromicro Conference Series on Software Engineering and Advanced Applications, August 2024, Paris, France",
+    "color": "blue"
+  },
+  {
+    "year": 2024,
+    "tag": "JSS 2024",
+    "authors": ["Weixing Zhang", "Jörg Holtmann", "Regina Hebig", "Jan-Philipp Steghöfer"],
+    "title": "Supporting Meta-model-based Language Evolution and Rapid Prototyping with Automated Grammar Optimization",
+    "url": "https://www.sciencedirect.com/science/article/pii/S0164121224001146",
+    "venue": "Journal of Systems and Software 214, 112069",
+    "color": "blue"
+  },
+  {
+    "year": 2024,
+    "authors": ["Weixing Zhang", "Jörg Holtmann", "Daniel Strüber", "Jan-Philipp Steghöfer"],
+    "title": "EATXT: A textual concrete syntax for EAST-ADL",
+    "url": "https://arxiv.org/abs/2407.09895",
+    "venue": "[PrePrint] July 2024, Gothenburg, Sweden",
+    "color": "green"
+  },
+
+  {
+    "year": 2023,
+    "tag": "Licentiate Thesis 2023",
+    "authors": ["Weixing Zhang"],
+    "title": "Towards Automated Support for the Co-Evolution of Meta-Models and Grammars",
+    "url": "https://www.proquest.com/openview/d501c8d6cb9b8cb42c3fc8cb09222469/1?pq-origsite=gscholar&cbl=2026366&diss=y",
+    "venue": "University of Gothenburg",
+    "color": "blue"
+  },
+  {
+    "year": 2023,
+    "tag": "MODELS'23",
+    "authors": ["Wenli Zhang", "Weixing Zhang", "Daniel Strüber", "Regina Hebig"],
+    "title": "Manual Abstraction in the Wild: A Multiple-Case Study on OSS Systems’ Class Diagrams and Implementations",
+    "url": "https://ieeexplore.ieee.org/abstract/document/10343882",
+    "venue": "MODELS'23 Proceedings of the 26th International Conference on Model Driven Engineering Languages and Systems, Oct 2023, Västerås, Sweden",
+    "color": "blue"
+  },
+  {
+    "year": 2023,
+    "tag": "SLE'23",
+    "authors": ["Weixing Zhang", "Regina Hebig", "Daniel Strüber", "Jan-Philipp Steghöfer"],
+    "title": "Automated Extraction of Grammar Optimization Rule Configurations for Metamodel-Grammar Co-evolution",
+    "url": "https://dl.acm.org/doi/abs/10.1145/3623476.3623525",
+    "venue": "Proceedings of the 16th ACM SIGPLAN International Conference on Software Language Engineering, ACM, 2023, Oct 2023, Lisbon, Portugal",
+    "color": "blue"
+  },
+  {
+    "year": 2023,
+    "tag": "MODELSWARD'23",
+    "authors": ["Weixing Zhang", "Regina Hebig", "Jan-Philipp Steghöfer", "Jörg Holtmann"],
+    "title": "Creating Python-Style Domain Specific Languages: A Semi-Automated Approach and Intermediate Results",
+    "url": "https://www.scitepress.org/Papers/2023/117449/117449.pdf",
+    "venue": "Proceedings of the 11th International Conference on Model-Based Software and Systems Engineering (MODELSWARD 2023), Feb 2023, Lisbon, Portugal",
+    "color": "blue"
+  },
+  {
+    "year": 2023,
+    "tag": "MODELSWARD'23",
+    "authors": ["Jörg Holtmann", "Jan-Philipp Steghöfer", "Weixing Zhang"],
+    "title": "Exploiting Meta-Model Structures in the Generation of Xtext Editors",
+    "url": "https://www.scitepress.org/Papers/2023/117459/117459.pdf",
+    "venue": "Proceedings of the 11th International Conference on Model-Based Software and Systems Engineering (MODELSWARD 2023), Feb 2023, Lisbon, Portugal",
+    "color": "blue"
+  },
+  {
+    "year": 2023,
+    "authors": ["Weixing Zhang", "Jan-Philipp Steghöfer", "Regina Hebig", "Daniel Strüber"],
+    "title": "A rapid prototyping language workbench for textual DSLs based on Xtext: Vision and progress",
+    "url": "https://arxiv.org/abs/2309.04347",
+    "venue": "[PrePrint] September 2023, Gothenburg, Sweden",
+    "color": "green"
+  },
+
+  {
+    "year": 2022,
+    "tag": "SoSyM 2022",
+    "authors": ["Istvan David", "Malvina Latifaj", "Jakob Pietron", "Weixing Zhang", "Federico Ciccozzi", "Ivano Malavolta", "Alexander Raschke", "Jan-Philipp Steghöfer", "Regina Hebig"],
+    "title": "Blended modeling in commercial and open-source model-driven software engineering tools: A systematic study",
+    "url": "https://link.springer.com/article/10.1007/S10270-022-01010-3",
+    "venue": "Software and Systems Modeling 22, no. 1 (2023): 415-447.",
+    "color": "purple"
+  }
+]

@@ -169,99 +169,16 @@
         <section id="news" class="mb-12 bg-white p-8 rounded-xl shadow-lg">
             <h3 class="text-3xl font-bold text-gray-800 section-heading">News & Updates</h3>
             
-            <ul class="list-none space-y-2">
-                <!-- 新闻/事件 1 -->
-                <li class="text-gray-700">
-                    <span class="font-semibold text-blue-600 w-24 inline-block flex-shrink-0">2026/09/18:</span> 
-                    Presentation at ICSME 2026: "Domain-Driven Design in Practice: A Mining Study of Maintenance and Evolution in Open-Source Repositories".
-                </li>
-
-                <!-- 新闻/事件 1 -->
-                <li class="text-gray-700">
-                    <span class="font-semibold text-blue-600 w-24 inline-block flex-shrink-0">2026/09/18:</span> 
-                    Presentation at ICSME 2026: "Two-Level vs. Multi-Level Modelling: An Empirical Study of Cascading Maintenance Burden".
-                </li>
-
-                <!-- 新闻/事件 1 -->
-                <li class="text-gray-700">
-                    <span class="font-semibold text-blue-600 w-24 inline-block flex-shrink-0">2026/07/07:</span> 
-                    Presentation at FSE 2026: "Round-trip Engineering for Tactical DDD: A Constraint-Based Vision for the Masses".
-                </li>
-
-                <!-- 新闻/事件 1 -->
-                <li class="text-gray-700">
-                    <span class="font-semibold text-blue-600 w-24 inline-block flex-shrink-0">2026/07/01:</span> 
-                    Presentation at ECMFA 2026: "Leveraging LLMs for Grammar Adaptation: A Study on Metamodel-Grammar Co-Evolution".
-                </li>
-
-                <!-- 新闻/事件 1 -->
-                <li class="text-gray-700">
-                    <span class="font-semibold text-blue-600 w-24 inline-block flex-shrink-0">2026/06/30:</span> 
-                    Best Paper Award at ECMFA'26: "LLM4MTLs: Automated Generation and Empirical Evaluation of Model Transformation Languages".
-                </li>
-
-                <!-- 新闻/事件 1 -->
-                <li class="text-gray-700">
-                    <span class="font-semibold text-blue-600 w-24 inline-block flex-shrink-0">2025/12/09:</span> 
-                    Provided a guest lecture "Software Repository Mining in Empirical Software Engineering" for the course "Empirical Software Engineering" at KIT.
-                </li>
-
-                <!-- 新闻/事件 1 -->
-                <li class="text-gray-700">
-                    <span class="font-semibold text-blue-600 w-24 inline-block flex-shrink-0">2025/10/15:</span> 
-                    Successfully defended my Doctoral dissertation at the University of Gothenburg.
-                </li>
-
-                <!-- 新闻/事件 1 -->
-                <li class="text-gray-700">
-                    <span class="font-semibold text-blue-600 w-24 inline-block flex-shrink-0">2025/10/01:</span> 
-                    Joined Karlsruhe Institute of Technology (KIT) as a Post-Doctoral Researcher.
-                </li>
-
-                <!-- 新闻/事件 1 -->
-                <li class="text-gray-700">
-                    <span class="font-semibold text-blue-600 w-24 inline-block flex-shrink-0">2025/06/10:</span> 
-                    Presentation at the First Large Language Models for Software Engineering Workshop (LLM4SE 2025).
-                </li>
-
-                <!-- 新闻/事件 1 -->
-                <li class="text-gray-700">
-                    <span class="font-semibold text-blue-600 w-24 inline-block flex-shrink-0">2024/08/29:</span> 
-                    Presentation at the 50th Euromicro Conference Series on Software Engineering and Advanced Applications (SEAA 2024).
-                </li>
-                
-                <!-- 新闻/事件 2 -->
-                <li class="text-gray-700">
-                    <span class="font-semibold text-blue-600 w-24 inline-block flex-shrink-0">2023/11/29:</span> 
-                    Passed the Licentiate thesis defense.
-                </li>
-
-                <!-- 新闻/事件 2 -->
-                <li class="text-gray-700">
-                    <span class="font-semibold text-blue-600 w-24 inline-block flex-shrink-0">2023/10/23:</span> 
-                    Presentation at the 16th ACM SIGPLAN International Conference on Software Language Engineering (SLE 2023)
-                </li>
-
-                <!-- 新闻/事件 2 -->
-                <li class="text-gray-700">
-                    <span class="font-semibold text-blue-600 w-24 inline-block flex-shrink-0">2023/02/20:</span> 
-                    Presentation at the 11th International Conference on Model-Based Software and Systems Engineering (MODELSWARD 2023)
-                </li>
-                
-                <!-- 新闻/事件 3 -->
-                <li class="text-gray-700">
-                    <span class="font-semibold text-blue-600 w-24 inline-block flex-shrink-0">2020/09/01:</span> 
-                    Joined the CSE department at the University of Gothenburg and Chalmers University of Gothenburg as a Ph.D. student.
-                </li>
-                
-                <!-- 您可以继续添加更多新闻，例如：论文接收、Grants 获批等 -->
-                <!-- 示例：<li class="text-gray-700"><span class="font-semibold text-blue-600 w-24 inline-block flex-shrink-0">2025/01/20:</span> Our paper on LLMs in SE was accepted by ICSE 2025.</li> -->
-
-            </ul>
+            <!-- 内容来自 data/news.json，由 js/main.js 渲染 -->
+            <ul id="news-list" class="list-none space-y-2"></ul>
         </section>
 
         <!-- 3. 出版物 (Publications) -->
-        <div id="publications-placeholder"></div>
+        <section id="publications" class="mb-12 bg-white p-8 rounded-xl shadow-lg">
+            <h3 class="text-3xl font-bold text-gray-800 section-heading">Publications</h3>
+            <!-- 内容来自 data/publications.json，由 js/main.js 渲染 -->
+            <div id="publications-list"></div>
+        </section>
 
         <!-- 4. 学术服务 (Services) -->
         <section id="services" class="mb-12 bg-white p-8 rounded-xl shadow-lg">
@@ -392,7 +309,7 @@
                         <p class="text-gray-600">Focus & Fusion Healthcare, Hangzhou, China</p>
                     </div>
                     <ul class="list-disc list-inside text-sm text-gray-600 mt-2 space-y-1">
-                        <li>Programming, Software R&D Team management,Complex Problem Solving, TUV audit. </li>
+                        <li>Programming, Software R&D Team management, Complex Problem Solving, TUV audit. </li>
                         <li>Interdisciplinary Project Management.</li>
                     </ul>
                 </div>
@@ -407,7 +324,7 @@
                             class="w-6 h-6 rounded-full object-cover border border-gray-200"
                             onerror="this.style.display='none'"
                         >
-                        <p class="text-gray-600">UniTTec Co,. Ltd., Hangzhou, China</p>
+                        <p class="text-gray-600">UniTTec Co., Ltd., Hangzhou, China</p>
                     </div>
                     <ul class="list-disc list-inside text-sm text-gray-600 mt-2 space-y-1">
                         <li>Embedded Middleware & Application Development.</li>
@@ -434,16 +351,16 @@
                 <li class="border-l-4 border-yellow-500 pl-4">
                     <p class="text-sm text-gray-500">Fall 2025, Karlsruhe Institute of Technology</p>
                     <p class="font-semibold text-gray-800">Course: Empirical Software Engineering</p>
-                    <p class="text-gray-600 text-sm">Role: Guest Lectuer. Provided a guest lecture "Software Repository Mining in Empirical Software Engineering.".</p>
+                    <p class="text-gray-600 text-sm">Role: Guest Lecturer. Provided a guest lecture "Software Repository Mining in Empirical Software Engineering."</p>
                 </li>
                 <li class="border-l-4 border-yellow-500 pl-4">
                     <p class="text-sm text-gray-500">Fall 2024, Beijing Jiaotong University</p>
-                    <p class="text-gray-600 text-sm">Role: Guest Lectuer. Provided a guest lecture "Model-Driven Engineering in Railway Signaling Systems.".</p>
+                    <p class="text-gray-600 text-sm">Role: Guest Lecturer. Provided a guest lecture "Model-Driven Engineering in Railway Signaling Systems."</p>
                 </li>
                 <li class="border-l-4 border-yellow-500 pl-4">
                     <p class="text-sm text-gray-500">Fall 2024, University of Gothenburg</p>
                     <p class="font-semibold text-gray-800">Course: Software Engineering for Data-Intensive AI Applications</p>
-                    <p class="text-gray-600 text-sm">Role: Lectuer. Provided part of the lectures in the whole course.</p>
+                    <p class="text-gray-600 text-sm">Role: Lecturer. Provided part of the lectures in the whole course.</p>
                     <p class="text-gray-600 text-sm">This project course addresses issues relevant for software engineering with respect to systems that use artificial intelligence techniques such as machine learning. 
                         The course addresses how software systems need to be developed, structured, and deployed in order to be able to achieve the performance required for realistic applications.</p>
                 </li>
@@ -458,7 +375,7 @@
                 <li class="border-l-4 border-yellow-500 pl-4">
                     <p class="text-sm text-gray-500">Fall 2023, University of Gothenburg</p>
                     <p class="font-semibold text-gray-800">Course: Software evolution project</p>
-                    <p class="text-gray-600 text-sm">Role: Teaching Assistant. Focused on Python implementation, technical support, and student mangement.</p>
+                    <p class="text-gray-600 text-sm">Role: Teaching Assistant. Focused on Python implementation, technical support, and student management.</p>
                     <p class="text-gray-600 text-sm">The purpose of this course is to familiarize the student with situations, activities, and techniques typical for software evolution, 
                         such as adding a new feature, refactoring, automating variability or testing, improving performance, re-balancing non-functional requirements, and so on.</p>
                 </li>
@@ -554,36 +471,7 @@
 
     </main>
 
-    <!-- 简单的 JavaScript 脚本用于平滑滚动 -->
-    <script>
-        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
-            anchor.addEventListener('click', function (e) {
-                e.preventDefault();
-                const targetId = this.getAttribute('href');
-                document.querySelector(targetId).scrollIntoView({
-                    behavior: 'smooth'
-                });
-            });
-        });
-    </script>
-
-    <script>
-        // 1. 自动加载 Publications 模块
-        fetch('publications.html')
-            .then(response => response.text())
-            .then(data => {
-                document.getElementById('publications-placeholder').innerHTML = data;
-            })
-            .catch(err => console.error('加载论文失败:', err));
-            
-        // 2. 自动加载 Courses 模块
-        fetch('courses.html')
-            .then(response => response.text())
-            .then(data => {
-                document.getElementById('courses-placeholder').innerHTML = data;
-            })
-            .catch(err => console.error('加载课程失败:', err));
-    </script>
+    <script src="js/main.js"></script>
 
 </body>
 </html>
