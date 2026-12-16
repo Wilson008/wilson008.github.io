@@ -14,13 +14,13 @@
   {
     "year": 2027,
     "tag": "ChainSEC'27",
-    "authors": ["Weixing Zhang", "Bowen Jiang", "Jinying Li", "Tianhai Liu", "Jialong Li", "Anne Koziolek"],
+    "authors": ["Weixing Zhang", "Jinying Li", "Bowen Jiang", "Tianhai Liu", "Jialong Li", "Anne Koziolek"],
     "title": "Where Did the Hallucinated Packages Go? Tracing Agent-Attributed Dependency Additions in Course-Related Repositories",
     "url": "papers/2027-chainsec-zhang.html",
     "venue": "The 1st Workshop on Software Supply Chain Security (ChainSEC 2027), co-located with ICSE 2027, April 2027, Dublin, Ireland",
     "color": "red",
     "pdf": "papers/2027-chainsec-zhang.pdf",
-    "bibtex": "@inproceedings{zhang2027chainsec,\n  author    = {Zhang, Weixing and Jiang, Bowen and Li, Jinying and Liu, Tianhai and Li, Jialong and Koziolek, Anne},\n  title     = {Where Did the Hallucinated Packages Go? Tracing Agent-Attributed Dependency Additions in Course-Related Repositories},\n  booktitle = {The 1st Workshop on Software Supply Chain Security (ChainSEC 2027), co-located with ICSE 2027},\n  address   = {Dublin, Ireland},\n  year      = {2027},\n  month     = apr,\n  doi       = {10.5445/IR/1000200722}\n}"
+    "bibtex": "@inproceedings{zhang2027chainsec,\n  author    = {Zhang, Weixing and Li, Jinying and Jiang, Bowen and Liu, Tianhai and Li, Jialong and Koziolek, Anne},\n  title     = {Where Did the Hallucinated Packages Go? Tracing Agent-Attributed Dependency Additions in Course-Related Repositories},\n  booktitle = {The 1st Workshop on Software Supply Chain Security (ChainSEC 2027), co-located with ICSE 2027},\n  address   = {Dublin, Ireland},\n  year      = {2027},\n  month     = apr,\n  doi       = {10.5445/IR/1000200722}\n}"
   },
 
   {
