@@ -1,5 +1,17 @@
 [
   {
+    "year": 2027,
+    "tag": "EMSE 2027",
+    "authors": ["Weixing Zhang", "Bowen Jiang*", "Yuhong Fu*", "Haowei Cheng", "Maximilian Hummel", "Vincenzo Scotti", "Nathan Hagel", "Jialong Li", "Georg Grossmann", "Markus Stumptner", "Regina Hebig", "Daniel Strüber", "Anne Koziolek"],
+    "title": "Large Language Models in Model-Driven Engineering: A Systematic Mapping Study",
+    "url": "https://link.springer.com/article/10.1007/s10664-026-10921-4",
+    "venue": "Empirical Software Engineering (EMSE), Volume 32, article number 3, (2027). Published: 16 July 2026",
+    "color": "blue",
+    "pdf": "papers/2026-llm4mde-sms.pdf",
+    "bibtex": "@article{zhang2027llm4mde,\n  author  = {Zhang, Weixing and Jiang, Bowen and Fu, Yuhong and Cheng, Haowei and Hummel, Maximilian and\n             Scotti, Vincenzo and Hagel, Nathan and Li, Jialong and Grossmann, Georg and Stumptner, Markus and\n             Hebig, Regina and Str{\\\"u}ber, Daniel and Koziolek, Anne},\n  title   = {Large Language Models in Model-Driven Engineering: A Systematic Mapping Study},\n  journal = {Empirical Software Engineering},\n  volume  = {32},\n  number  = {1},\n  pages   = {3},\n  year    = {2027},\n  doi     = {10.1007/s10664-026-10921-4},\n  url     = {https://link.springer.com/article/10.1007/s10664-026-10921-4}\n}"
+  },
+
+  {
     "year": 2026,
     "tag": "FSE'26",
     "authors": ["Weixing Zhang", "Mario Herb", "Martin Armbruster", "Bowen Jiang", "Marcel Vielsack", "Anne Koziolek"],
@@ -8,17 +20,6 @@
     "venue": "The ACM International Conference on the Foundations of Software Engineering",
     "color": "red",
     "pdf": "papers/2026-fse-vision.pdf"
-  },
-  {
-    "year": 2026,
-    "tag": "EMSE 2026",
-    "authors": ["Weixing Zhang", "Bowen Jiang*", "Yuhong Fu*", "Haowei Cheng", "Maximilian Hummel", "Vincenzo Scotti", "Nathan Hagel", "Jialong Li", "Georg Grossmann", "Markus Stumptner", "Regina Hebig", "Daniel Strüber", "Anne Koziolek"],
-    "title": "Large Language Models in Model-Driven Engineering: A Systematic Mapping Study",
-    "url": "papers/2026-llm4mde-sms.html",
-    "venue": "Empirical Software Engineering (EMSE), Accepted, (2026). Soon to be Published",
-    "color": "blue",
-    "pdf": "papers/2026-llm4mde-sms.pdf",
-    "bibtex": "@misc{zhang2026llm4mde,\n  author    = {Zhang, Weixing and Jiang, Bowen and Fu, Yuhong and Cheng, Haowei and Hummel, Maximilian and\n               Scotti, Vincenzo and Hagel, Nathan and Li, Jialong and Grossmann, Georg and Stumptner, Markus and\n               Hebig, Regina and Str{\\\"u}ber, Daniel and Koziolek, Anne},\n  title     = {Large Language Models in Model-Driven Engineering: A Systematic Mapping Study},\n  year      = {2026},\n  url       = {https://publikationen.bibliothek.kit.edu/1000193410},\n  doi       = {10.5445/IR/1000193410},\n  publisher = {Karlsruhe Institute of Technology (KIT)}\n}"
   },
   {
     "year": 2026,
