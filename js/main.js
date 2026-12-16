@@ -1,8 +1,10 @@
-// 站点脚本：
-//   1. 从 data/news.json 渲染 News & Updates
-//   2. 从 data/publications.json 渲染 Publications（按 year 分组，年份降序，组内保持 JSON 中的顺序）
-//   3. 加载 courses.html 片段
-//   4. 导航平滑滚动
+// 全站脚本（index.html 和 publications.html 共用），页面上有哪个容器就渲染哪个：
+//   #news-list                    主页 News & Updates，来自 data/news.json
+//   #selected-publications-list   主页 Selected Publications：publications.json 中 "selected": true 的条目，按文件中的顺序
+//   #publications-list            Publications 页面：全部论文，按 year 分组，年份降序，组内保持文件中的顺序
+//   #publication-year-nav         Publications 页面左侧导航里的年份跳转链接
+//   #courses-placeholder          主页 Courses & Training，加载 courses.html 片段
+// 另外处理导航的平滑滚动。
 //
 // news.json 条目:         { "date": "YYYY/MM/DD", "text": "..." }   —— text 按 HTML 插入，可写 <a> 链接
 // publications.json 条目:  {
@@ -15,6 +17,7 @@
 //   "color": "blue",              可选，venue 颜色：blue | red | green | purple，默认 blue
 //   "pdf": "papers/x.pdf",        可选，显示 PDF 链接
 //   "bibtex": "@article{...}"     可选，显示可折叠 BibTeX
+//   "selected": true              可选，出现在主页的 Selected Publications 中
 // }
 
 const SELF_NAME = 'Weixing Zhang';
@@ -77,12 +80,28 @@ function renderPublications(pubs) {
     }
     const years = [...byYear.keys()].sort((a, b) => b - a);
     return years.map(year => `
-        <div class="mb-6">
+        <div id="year-${year}" class="mb-6 scroll-mt-4">
             <h4 class="text-xl font-bold text-gray-800 mb-3 border-b pb-1">${year}</h4>
             <ul class="space-y-3 text-gray-700">
                 ${byYear.get(year).map(renderPublication).join('\n')}
             </ul>
         </div>`).join('\n');
+}
+
+function groupYears(pubs) {
+    return [...new Set(pubs.map(p => p.year))].sort((a, b) => b - a);
+}
+
+function renderSelectedPublications(pubs) {
+    return `<ul class="space-y-3 text-gray-700">
+        ${pubs.filter(p => p.selected).map(renderPublication).join('\n')}
+    </ul>`;
+}
+
+function renderYearNav(pubs) {
+    return groupYears(pubs).map(year =>
+        `<a href="#year-${year}" class="text-gray-700 hover:text-blue-600 transition duration-150 p-2 pl-6 rounded-lg hover:bg-gray-100">${year}</a>`
+    ).join('\n');
 }
 
 function renderNews(items) {
@@ -93,9 +112,14 @@ function renderNews(items) {
         </li>`).join('\n');
 }
 
+const cache = {};
+
 function load(url, targetId, render, type = 'json') {
     const target = document.getElementById(targetId);
-    return fetch(url)
+    if (!target) return Promise.resolve();
+    cache[url] = cache[url] || fetch(url);
+    return cache[url]
+        .then(r => r.clone())
         .then(r => {
             if (!r.ok) throw new Error(`${r.status} ${r.statusText}`);
             return type === 'json' ? r.json() : r.text();
@@ -107,9 +131,17 @@ function load(url, targetId, render, type = 'json') {
         });
 }
 
-load('data/news.json', 'news-list', renderNews);
-load('data/publications.json', 'publications-list', renderPublications);
-load('courses.html', 'courses-placeholder', html => html, 'text');
+Promise.all([
+    load('data/news.json', 'news-list', renderNews),
+    load('data/publications.json', 'selected-publications-list', renderSelectedPublications),
+    load('data/publications.json', 'publications-list', renderPublications),
+    load('data/publications.json', 'publication-year-nav', renderYearNav),
+    load('courses.html', 'courses-placeholder', html => html, 'text'),
+]).then(() => {
+    // 内容是异步插入的：如果地址里带 #锚点，等内容出来后再跳过去
+    const target = location.hash && document.querySelector(location.hash);
+    if (target) target.scrollIntoView();
+});
 
 // 平滑滚动（事件委托，动态插入的锚点也有效）
 document.addEventListener('click', e => {

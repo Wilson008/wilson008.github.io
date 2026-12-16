@@ -1,5 +1,6 @@
 [
   {
+    "selected": true,
     "year": 2027,
     "tag": "EMSE 2027",
     "authors": ["Weixing Zhang", "Bowen Jiang*", "Yuhong Fu*", "Haowei Cheng", "Maximilian Hummel", "Vincenzo Scotti", "Nathan Hagel", "Jialong Li", "Georg Grossmann", "Markus Stumptner", "Regina Hebig", "Daniel Strüber", "Anne Koziolek"],
@@ -12,6 +13,7 @@
   },
 
   {
+    "selected": true,
     "year": 2026,
     "tag": "FSE'26",
     "authors": ["Weixing Zhang", "Mario Herb", "Martin Armbruster", "Bowen Jiang", "Marcel Vielsack", "Anne Koziolek"],
@@ -22,6 +24,7 @@
     "pdf": "papers/2026-fse-vision.pdf"
   },
   {
+    "selected": true,
     "year": 2026,
     "tag": "EMSE 2026",
     "authors": ["Weixing Zhang", "Regina Hebig", "Daniel Strüber"],
@@ -31,6 +34,7 @@
     "color": "blue"
   },
   {
+    "selected": true,
     "year": 2026,
     "tag": "SoSyM 2026",
     "authors": ["Weixing Zhang", "Bowen Jiang", "Yuhong Fu", "Anne Koziolek", "Regina Hebig", "Daniel Strüber"],
@@ -69,6 +73,7 @@
     "pdf": "papers/2026-icsme-rr-fu.pdf"
   },
   {
+    "selected": true,
     "year": 2026,
     "tag": "ECMFA'26",
     "authors": ["Weixing Zhang", "Bowen Jiang", "Rahul Sharma", "Regina Hebig", "Daniel Strüber"],
