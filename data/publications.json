@@ -11,6 +11,17 @@
     "pdf": "papers/2026-llm4mde-sms.pdf",
     "bibtex": "@article{zhang2027llm4mde,\n  author  = {Zhang, Weixing and Jiang, Bowen and Fu, Yuhong and Cheng, Haowei and Hummel, Maximilian and\n             Scotti, Vincenzo and Hagel, Nathan and Li, Jialong and Grossmann, Georg and Stumptner, Markus and\n             Hebig, Regina and Str{\\\"u}ber, Daniel and Koziolek, Anne},\n  title   = {Large Language Models in Model-Driven Engineering: A Systematic Mapping Study},\n  journal = {Empirical Software Engineering},\n  volume  = {32},\n  number  = {1},\n  pages   = {3},\n  year    = {2027},\n  doi     = {10.1007/s10664-026-10921-4},\n  url     = {https://link.springer.com/article/10.1007/s10664-026-10921-4}\n}"
   },
+  {
+    "year": 2027,
+    "tag": "ChainSEC'27",
+    "authors": ["Weixing Zhang", "Bowen Jiang", "Jinying Li", "Tianhai Liu", "Jialong Li", "Anne Koziolek"],
+    "title": "Where Did the Hallucinated Packages Go? Tracing Agent-Attributed Dependency Additions in Course-Related Repositories",
+    "url": "papers/2027-chainsec-zhang.html",
+    "venue": "The 1st Workshop on Software Supply Chain Security (ChainSEC 2027), co-located with ICSE 2027, April 2027, Dublin, Ireland",
+    "color": "red",
+    "pdf": "papers/2027-chainsec-zhang.pdf",
+    "bibtex": "@inproceedings{zhang2027chainsec,\n  author    = {Zhang, Weixing and Jiang, Bowen and Li, Jinying and Liu, Tianhai and Li, Jialong and Koziolek, Anne},\n  title     = {Where Did the Hallucinated Packages Go? Tracing Agent-Attributed Dependency Additions in Course-Related Repositories},\n  booktitle = {The 1st Workshop on Software Supply Chain Security (ChainSEC 2027), co-located with ICSE 2027},\n  address   = {Dublin, Ireland},\n  year      = {2027},\n  month     = apr,\n  doi       = {10.5445/IR/1000200722}\n}"
+  },
 
   {
     "selected": true,
