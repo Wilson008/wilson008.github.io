@@ -12,6 +12,16 @@
     "bibtex": "@article{zhang2027llm4mde,\n  author  = {Zhang, Weixing and Jiang, Bowen and Fu, Yuhong and Cheng, Haowei and Hummel, Maximilian and\n             Scotti, Vincenzo and Hagel, Nathan and Li, Jialong and Grossmann, Georg and Stumptner, Markus and\n             Hebig, Regina and Str{\\\"u}ber, Daniel and Koziolek, Anne},\n  title   = {Large Language Models in Model-Driven Engineering: A Systematic Mapping Study},\n  journal = {Empirical Software Engineering},\n  volume  = {32},\n  number  = {1},\n  pages   = {3},\n  year    = {2027},\n  doi     = {10.1007/s10664-026-10921-4},\n  url     = {https://link.springer.com/article/10.1007/s10664-026-10921-4}\n}"
   },
   {
+    "selected": true,
+    "year": 2027,
+    "tag": "TOSEM 2027",
+    "authors": ["Bowen Jiang", "Haowei Cheng", "Yuhong Fu", "Anne Koziolek", "Jialong Li", "Weixing Zhang"],
+    "title": "Requirements After the First Edit: Mining Late Requirement Emergence and Rework in Real-World Coding-Agent Sessions",
+    "url": "https://arxiv.org/abs/2609.03028",
+    "venue": "ACM Transactions on Software Engineering and Methodology (TOSEM), Accepted, (2027). To appear",
+    "color": "blue"
+  },
+  {
     "year": 2027,
     "tag": "ChainSEC'27",
     "authors": ["Weixing Zhang", "Jinying Li", "Bowen Jiang", "Tianhai Liu", "Jialong Li", "Anne Koziolek"],
@@ -84,7 +94,6 @@
     "pdf": "papers/2026-icsme-rr-fu.pdf"
   },
   {
-    "selected": true,
     "year": 2026,
     "tag": "ECMFA'26",
     "authors": ["Weixing Zhang", "Bowen Jiang", "Rahul Sharma", "Regina Hebig", "Daniel Strüber"],
