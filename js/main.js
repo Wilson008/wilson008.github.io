@@ -1,9 +1,8 @@
-// 全站脚本（index.html 和 publications.html 共用），页面上有哪个容器就渲染哪个：
+// 全站脚本（index.html、publications.html、courses.html 共用），页面上有哪个容器就渲染哪个：
 //   #news-list                    主页 News & Updates，来自 data/news.json
 //   #selected-publications-list   主页 Selected Publications：publications.json 中 "selected": true 的条目，按文件中的顺序
 //   #publications-list            Publications 页面：全部论文，按 year 分组，年份降序，组内保持文件中的顺序
 //   #publication-year-nav         Publications 页面左侧导航里的年份跳转链接
-//   #courses-placeholder          主页 Courses & Training，加载 courses.html 片段
 // 另外处理导航的平滑滚动。
 //
 // news.json 条目:         { "date": "YYYY/MM/DD", "text": "..." }   —— text 按 HTML 插入，可写 <a> 链接
@@ -136,7 +135,6 @@ Promise.all([
     load('data/publications.json', 'selected-publications-list', renderSelectedPublications),
     load('data/publications.json', 'publications-list', renderPublications),
     load('data/publications.json', 'publication-year-nav', renderYearNav),
-    load('courses.html', 'courses-placeholder', html => html, 'text'),
 ]).then(() => {
     // 内容是异步插入的：如果地址里带 #锚点，等内容出来后再跳过去
     const target = location.hash && document.querySelector(location.hash);
