@@ -44,7 +44,7 @@ function renderAuthor(name) {
         star = '<sup>*</sup>';
     }
     const html = escapeHtml(name) + star;
-    return name === SELF_NAME ? `<span class="font-medium">${html}</span>` : html;
+    return name === SELF_NAME ? `<span class="font-bold text-gray-900">${html}</span>` : html;
 }
 
 function renderPublication(p) {
