@@ -125,8 +125,13 @@
         <section id="news" class="mb-6 bg-white p-5 md:p-6 rounded-xl shadow-lg">
             <h3 class="text-3xl font-bold text-gray-800 section-heading">News & Updates</h3>
             
-            <!-- 内容来自 data/news.json，由 js/main.js 渲染 -->
+            <!-- 内容来自 data/news.json 中最近的 10 条，由 js/main.js 渲染 -->
             <ul id="news-list" class="list-none space-y-2"></ul>
+            <div class="mt-6 pt-4 border-t border-gray-100 text-right">
+                <a href="news.html" class="inline-flex items-center font-semibold text-blue-600 hover:text-blue-800 hover:underline">
+                    View all news &rarr;
+                </a>
+            </div>
         </section>
 
         <!-- 3. 精选出版物 (Selected Publications) -->

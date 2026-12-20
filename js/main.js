@@ -1,5 +1,6 @@
-// 全站脚本（index.html、publications.html、courses.html 共用），页面上有哪个容器就渲染哪个：
-//   #news-list                    主页 News & Updates，来自 data/news.json
+// 全站脚本（index.html、news.html、publications.html、courses.html 共用），页面上有哪个容器就渲染哪个：
+//   #news-list                    主页 News & Updates：data/news.json 中最近的 HOME_NEWS_LIMIT 条
+//   #news-all-list                News 页面：全部新闻
 //   #selected-publications-list   主页 Selected Publications：publications.json 中 "selected": true 的条目，按文件中的顺序
 //   #publications-list            Publications 页面：全部论文，按 year 分组，年份降序，组内保持文件中的顺序
 //   #publication-year-nav         Publications 页面左侧导航里的年份跳转链接
@@ -20,6 +21,9 @@
 // }
 
 const SELF_NAME = 'Weixing Zhang';
+
+// 主页 News & Updates 显示的条数
+const HOME_NEWS_LIMIT = 10;
 
 const VENUE_COLORS = {
     blue: 'text-blue-600',
@@ -103,6 +107,19 @@ function renderYearNav(pubs) {
     ).join('\n');
 }
 
+function sortNews(items) {
+    // 按日期从新到旧；同一天的保持文件中的顺序
+    return [...items].sort((a, b) => b.date.localeCompare(a.date));
+}
+
+function renderRecentNews(items) {
+    return renderNews(sortNews(items).slice(0, HOME_NEWS_LIMIT));
+}
+
+function renderAllNews(items) {
+    return renderNews(sortNews(items));
+}
+
 function renderNews(items) {
     return items.map(n => `
         <li class="text-gray-700">
@@ -131,7 +148,8 @@ function load(url, targetId, render, type = 'json') {
 }
 
 Promise.all([
-    load('data/news.json', 'news-list', renderNews),
+    load('data/news.json', 'news-list', renderRecentNews),
+    load('data/news.json', 'news-all-list', renderAllNews),
     load('data/publications.json', 'selected-publications-list', renderSelectedPublications),
     load('data/publications.json', 'publications-list', renderPublications),
     load('data/publications.json', 'publication-year-nav', renderYearNav),
