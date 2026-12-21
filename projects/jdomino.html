@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>JDomInO | Dr. Weixing Zhang</title>
+    <meta name="description" content="JDomInO supports Domain-Driven Design in Java applications. Weixing Zhang contributes model-driven engineering expertise and develops the Domain Model Verifier.">
+    <link rel="canonical" href="https://wilson008.github.io/projects/jdomino.html">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="../css/site.css">
+</head>
+<body>
+    <nav class="md:fixed md:left-0 md:top-0 md:h-full md:w-48 bg-white shadow-md p-4 z-50 overflow-y-auto">
+        <a href="../index.html" aria-label="Home" class="hidden md:block mb-6 pt-2 pb-4 border-b border-gray-100">
+            <img src="../figures/profile.png" alt="Weixing Zhang" class="mx-auto w-16 h-16 rounded-full border-2 border-blue-500 object-cover">
+        </a>
+        <div class="flex flex-wrap md:flex-col gap-2 text-sm font-medium text-gray-700">
+            <a href="../index.html#projects" class="p-2 text-blue-700 hover:underline">&larr; Selected Projects</a>
+            <a href="#papers" class="p-2 hover:text-blue-600">Related Publications</a>
+        </div>
+    </nav>
+    <main class="md:ml-48 max-w-6xl p-4 md:p-6 text-gray-700 leading-relaxed">
+        <article id="en" class="mb-6 bg-white p-5 md:p-6 rounded-xl shadow-lg">
+            <header class="flex items-center gap-4 border-b pb-4">
+                <img src="../logos/jdomino.webp" alt="" class="w-16 md:w-24">
+                <div>
+                    <h1 class="text-3xl font-bold text-gray-900">JDomInO</h1>
+                    <p class="font-medium">Java Domain In Objects</p>
+                    <p class="text-sm text-gray-500 mt-1">Model-Driven Engineering Expert &amp; Toolchain Developer</p>
+                </div>
+            </header>
+            <h2 class="mt-5 mb-2 font-bold text-xl text-blue-800">Background</h2>
+            <p>Domain-Driven Design (DDD) gives developers and domain experts a shared vocabulary for business rules. As a Java application evolves, the model and the code can drift apart. For example, a developer might change which objects belong to an aggregate without updating the domain model. The team then has two different accounts of the same design.</p>
+            <h2 class="mt-5 mb-2 font-bold text-xl text-blue-800">What We Did</h2>
+            <p>We developed a toolchain for Java enterprise applications that connects domain modelling, model verification, and code generation. It supports round-trip engineering so that teams can carry changes from the model into Java code and bring changes in the code back into the model.</p>
+            <h2 class="mt-5 mb-2 font-bold text-xl text-blue-800">My Role</h2>
+            <p><strong>Model-Driven Engineering Expert.</strong> I help the team translate tactical DDD concepts into modelling rules that tools can check.</p>
+            <p class="mt-3"><strong>Toolchain Developer.</strong> I am responsible for developing the <strong>Domain Model Verifier</strong>, the component that checks domain models against those rules.</p>
+        </article>
+        <section id="papers" class="bg-white p-5 md:p-6 rounded-xl shadow-lg">
+            <h2 class="section-heading text-2xl font-bold text-gray-900">Related Publications</h2>
+            <ul class="divide-y divide-gray-200">
+                <li class="py-4">
+                    [FSE'26] <strong class="text-gray-900">Weixing Zhang</strong>, Mario Herb, Martin Armbruster, Bowen Jiang, Marcel Vielsack, Anne Koziolek,
+                    <a class="font-semibold text-blue-700 hover:underline" href="../papers/2026-fse-vision.html">"Round-trip Engineering for Tactical DDD: A Constraint-Based Vision for the Masses."</a>
+                    <em class="block text-sm text-gray-600 mt-1">The ACM International Conference on the Foundations of Software Engineering
+                        <a class="ml-2 text-blue-700 hover:underline" href="../papers/2026-fse-vision.pdf">PDF</a>
+                    </em>
+                </li>
+                <li class="py-4">
+                    [ICSME'26] <strong class="text-gray-900">Weixing Zhang</strong>, Bowen Jiang, Yuhong Fu, Haowei Cheng, Mario Herb, Anne Koziolek,
+                    <a class="font-semibold text-blue-700 hover:underline" href="../papers/2026-icsme-rr-zhang.html">"Domain-Driven Design in Practice: A Mining Study of Maintenance and Evolution in Open-Source Repositories."</a>
+                    <em class="block text-sm text-gray-600 mt-1">International Conference on Software Maintenance and Evolution (ICSME) - Registered Reports, Accepted, (2026).
+                        <a class="ml-2 text-blue-700 hover:underline" href="../papers/2026-icsme-rr-zhang.pdf">PDF</a>
+                    </em>
+                </li>
+                <li class="py-4">
+                    [Preprint] <strong class="text-gray-900">Weixing Zhang</strong>, Mario Herb, Wai Chung Dorothy Cheng, Michael Wagner, Bowen Jiang, Tianhai Liu, Anne Koziolek,
+                    <a class="font-semibold text-blue-700 hover:underline" href="https://arxiv.org/pdf/2608.05612">"Keeping Models and Code in Sync: Roundtrip Engineering for Tactical Domain-Driven Design."</a>
+                    <em class="block text-sm text-gray-600 mt-1">arXiv:2608.05612, August 2026</em>
+                </li>
+            </ul>
+        </section>
+    </main>
+</body>
+</html>
