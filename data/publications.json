@@ -23,6 +23,17 @@
   },
   {
     "year": 2027,
+    "tag": "CHASE'27",
+    "authors": ["Weixing Zhang", "Bowen Jiang", "Xiaoliang Zhang", "Sirui Liu", "Tianhai Liu", "Jialong Li", "Anne Koziolek"],
+    "title": "Who Guards the Gatekeepers? Human Oversight in Open-Source Development with AI Coding Agents",
+    "url": "papers/2027-chase-zhang.html",
+    "venue": "The 20th International Conference on Cooperative and Human Aspects of Software Engineering (CHASE 2027), Accepted, (2027). To appear",
+    "color": "red",
+    "pdf": "papers/2027-chase-zhang.pdf",
+    "bibtex": "@inproceedings{zhang2027chase,\n  author    = {Zhang, Weixing and Jiang, Bowen and Zhang, Xiaoliang and Liu, Sirui and Liu, Tianhai and Li, Jialong and Koziolek, Anne},\n  title     = {Who Guards the Gatekeepers? Human Oversight in Open-Source Development with AI Coding Agents},\n  booktitle = {Proceedings of the 20th International Conference on Cooperative and Human Aspects of Software Engineering (CHASE 2027)},\n  year      = {2027},\n  note      = {Accepted, to appear},\n  doi       = {10.5445/IR/1000201041},\n  url       = {https://doi.org/10.5445/IR/1000201041}\n}"
+  },
+  {
+    "year": 2027,
     "tag": "ChainSEC'27",
     "authors": ["Weixing Zhang", "Jinying Li", "Bowen Jiang", "Tianhai Liu", "Jialong Li", "Anne Koziolek"],
     "title": "Where Did the Hallucinated Packages Go? Tracing Agent-Attributed Dependency Additions in Course-Related Repositories",
