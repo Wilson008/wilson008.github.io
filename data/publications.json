@@ -172,6 +172,7 @@
     "color": "blue"
   },
   {
+    "selected": true,
     "year": 2024,
     "tag": "JSS 2024",
     "authors": ["Weixing Zhang", "Jörg Holtmann", "Regina Hebig", "Jan-Philipp Steghöfer"],
