@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>BUMBLE &amp; EATXT | Dr. Weixing Zhang</title>
+    <meta name="description" content="Weixing Zhang's work on blended modelling in the ITEA BUMBLE project, including EATXT, an Xtext-based textual notation and editor for EAST-ADL.">
+    <link rel="canonical" href="https://wilson008.github.io/projects/bumble.html">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="../css/site.css">
+</head>
+<body>
+    <nav class="md:fixed md:left-0 md:top-0 md:h-full md:w-48 bg-white shadow-md p-4 z-50 overflow-y-auto">
+        <a href="../index.html" aria-label="Home" class="hidden md:block mb-6 pt-2 pb-4 border-b border-gray-100">
+            <img src="../figures/profile.png" alt="Weixing Zhang" class="mx-auto w-16 h-16 rounded-full border-2 border-blue-500 object-cover">
+        </a>
+        <div class="flex flex-wrap md:flex-col gap-2 text-sm font-medium text-gray-700">
+            <a href="../index.html#projects" class="p-2 text-blue-700 hover:underline">&larr; Selected Projects</a>
+            <a href="#papers" class="p-2 hover:text-blue-600">Related Publications</a>
+        </div>
+    </nav>
+    <main class="md:ml-48 max-w-6xl p-4 md:p-6 text-gray-700 leading-relaxed">
+        <article id="en" class="mb-6 bg-white p-5 md:p-6 rounded-xl shadow-lg">
+            <header class="flex items-center gap-4 border-b pb-4">
+                <img src="../logos/bumble_logo.png" alt="" class="w-16 md:w-24">
+                <div>
+                    <h1 class="text-3xl font-bold text-gray-900">BUMBLE</h1>
+                    <p class="font-medium">Blended Modelling for Enhanced Software and Systems Engineering</p>
+                    <p class="text-sm text-gray-500 mt-1">ITEA 18006 &middot; Researcher &amp; Developer</p>
+                </div>
+            </header>
+            <h2 class="mt-5 mb-2 font-bold text-xl text-blue-800">Background</h2>
+            <p>A diagram makes it easy to see how components connect. Text helps engineers compare revisions and edit several similar components at once. When teams maintain the two representations separately, a change to one can leave the other out of date.</p>
+            <h2 class="mt-5 mb-2 font-bold text-xl text-blue-800">What We Did</h2>
+            <p>In BUMBLE, we developed a framework for generating modelling environments that combine graphical and textual editors for domain-specific languages. Both views work with the same model, so engineers can switch between them as their tasks change.</p>
+            <h2 class="mt-5 mb-2 font-bold text-xl text-blue-800">My Contribution</h2>
+            <p>I used Xtext to develop <strong>EATXT</strong>, a textual notation and accompanying editor for EAST-ADL, a language for modelling automotive electronic systems. With EATXT, engineers can describe the components of a system and their relationships in text.</p>
+        </article>
+        <section id="papers" class="bg-white p-5 md:p-6 rounded-xl shadow-lg">
+            <h2 class="section-heading text-2xl font-bold text-gray-900">Related Publications</h2>
+            <ul class="divide-y divide-gray-200">
+                <li class="py-4">
+                    [SLE'23] <strong class="text-gray-900">Weixing Zhang</strong>, Regina Hebig, Daniel Strüber, Jan-Philipp Steghöfer,
+                    <a class="font-semibold text-blue-700 hover:underline" href="https://dl.acm.org/doi/abs/10.1145/3623476.3623525">"Automated Extraction of Grammar Optimization Rule Configurations for Metamodel-Grammar Co-evolution."</a>
+                    <em class="block text-sm text-gray-600 mt-1">Proceedings of the 16th ACM SIGPLAN International Conference on Software Language Engineering, ACM, 2023, Oct 2023, Lisbon, Portugal</em>
+                </li>
+                <li class="py-4">
+                    [MODELSWARD'23] <strong class="text-gray-900">Weixing Zhang</strong>, Regina Hebig, Jan-Philipp Steghöfer, Jörg Holtmann,
+                    <a class="font-semibold text-blue-700 hover:underline" href="https://www.scitepress.org/Papers/2023/117449/117449.pdf">"Creating Python-Style Domain Specific Languages: A Semi-Automated Approach and Intermediate Results."</a>
+                    <em class="block text-sm text-gray-600 mt-1">Proceedings of the 11th International Conference on Model-Based Software and Systems Engineering (MODELSWARD 2023), Feb 2023, Lisbon, Portugal</em>
+                </li>
+                <li class="py-4">
+                    [MODELSWARD'23] Jörg Holtmann, Jan-Philipp Steghöfer, <strong class="text-gray-900">Weixing Zhang</strong>,
+                    <a class="font-semibold text-blue-700 hover:underline" href="https://www.scitepress.org/Papers/2023/117459/117459.pdf">"Exploiting Meta-Model Structures in the Generation of Xtext Editors."</a>
+                    <em class="block text-sm text-gray-600 mt-1">Proceedings of the 11th International Conference on Model-Based Software and Systems Engineering (MODELSWARD 2023), Feb 2023, Lisbon, Portugal</em>
+                </li>
+                <li class="py-4">
+                    <strong class="text-gray-900">Weixing Zhang</strong>, Jan-Philipp Steghöfer, Regina Hebig, Daniel Strüber,
+                    <a class="font-semibold text-blue-700 hover:underline" href="https://arxiv.org/abs/2309.04347">"A rapid prototyping language workbench for textual DSLs based on Xtext: Vision and progress."</a>
+                    <em class="block text-sm text-gray-600 mt-1">[PrePrint] September 2023, Gothenburg, Sweden</em>
+                </li>
+                <li class="py-4">
+                    [JSS 2024] <strong class="text-gray-900">Weixing Zhang</strong>, Jörg Holtmann, Regina Hebig, Jan-Philipp Steghöfer,
+                    <a class="font-semibold text-blue-700 hover:underline" href="https://www.sciencedirect.com/science/article/pii/S0164121224001146">"Supporting Meta-model-based Language Evolution and Rapid Prototyping with Automated Grammar Optimization."</a>
+                    <em class="block text-sm text-gray-600 mt-1">Journal of Systems and Software 214, 112069</em>
+                </li>
+                <li class="py-4">
+                    <strong class="text-gray-900">Weixing Zhang</strong>, Jörg Holtmann, Daniel Strüber, Jan-Philipp Steghöfer,
+                    <a class="font-semibold text-blue-700 hover:underline" href="https://arxiv.org/abs/2407.09895">"EATXT: A textual concrete syntax for EAST-ADL."</a>
+                    <em class="block text-sm text-gray-600 mt-1">[PrePrint] July 2024, Gothenburg, Sweden</em>
+                </li>
+                <li class="py-4">
+                    [Technical Report] <strong class="text-gray-900">Weixing Zhang</strong>, Jörg Holtmann,
+                    <a class="font-semibold text-blue-700 hover:underline" href="https://research.chalmers.se/en/publication/538960">"Unresolved Challenges and Potential Features in EATXT."</a>
+                    <em class="block text-sm text-gray-600 mt-1">Chalmers University of Technology, 2023</em>
+                </li>
+            </ul>
+        </section>
+        <div class="my-6 text-center">
+            <a href="https://itea4.org/project/bumble.html" target="_blank" rel="noopener noreferrer" class="inline-flex rounded-lg bg-blue-700 px-5 py-3 font-semibold text-white hover:bg-blue-800">Visit BUMBLE on ITEA &nearr;</a>
+        </div>
+    </main>
+</body>
+</html>
