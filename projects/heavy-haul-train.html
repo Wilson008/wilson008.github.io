@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Intelligent Driving Assistance System for Heavy-Haul Trains | Dr. Weixing Zhang</title>
+    <meta name="description" content="An industrial R&amp;D project (2013–2014) on a driver advisory system for heavy-haul freight trains: background, what the system does, and Weixing Zhang's contribution. In English and Chinese.">
+    <link rel="canonical" href="https://wilson008.github.io/projects/heavy-haul-train.html" />
+    <!-- 加载 Tailwind CSS 框架 -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- 全站共用样式 -->
+    <link rel="stylesheet" href="../css/site.css">
+</head>
+<body>
+
+    <!-- 左侧导航：返回主页 -->
+    <nav class="md:fixed md:left-0 md:top-0 md:h-full md:w-48 bg-white shadow-md p-4 z-50 overflow-y-auto">
+        <div class="flex flex-col items-center mb-6 pt-2 pb-4 border-b border-gray-100">
+            <a href="../index.html" aria-label="Home">
+                <img src="../figures/profile.png" alt="Mini Avatar" class="w-16 h-16 rounded-full border-2 border-blue-500 mb-2 object-cover">
+            </a>
+        </div>
+
+        <div class="flex flex-col space-y-2 text-sm font-medium">
+            <a href="../index.html#projects" class="text-gray-700 hover:text-blue-600 transition duration-150 p-2 rounded-lg hover:bg-gray-100">&larr; Selected Projects</a>
+            <a href="#en" class="text-gray-700 hover:text-blue-600 transition duration-150 p-2 rounded-lg hover:bg-gray-100">English</a>
+            <a href="#zh" lang="zh-CN" class="text-gray-700 hover:text-blue-600 transition duration-150 p-2 rounded-lg hover:bg-gray-100">中文</a>
+        </div>
+    </nav>
+
+    <main class="md:ml-48 max-w-6xl p-4 md:p-6">
+
+        <!-- English -->
+        <article id="en" class="mb-6 bg-white p-5 md:p-6 rounded-xl shadow-lg text-gray-700 leading-relaxed">
+            <img src="../figures/heavy-haul-train.png" alt="Heavy-haul freight train" width="547" height="365" class="w-full md:w-80 h-auto rounded-lg mb-4 md:float-right md:ml-6">
+            <h1 class="text-3xl font-bold text-gray-800">Intelligent Driving Assistance System for Heavy-Haul Trains</h1>
+            <p class="text-sm text-gray-500 mt-1 mb-4">2013 &ndash; 2014 &middot; Industrial R&amp;D project &middot; Prototype Lead &amp; Software Developer</p>
+
+            <h2 class="text-xl font-bold text-blue-800 mb-2">Background</h2>
+            <p class="mb-4">A heavy-haul freight train can weigh ten thousand tonnes. It has enormous inertia, and its air brakes respond with a delay. On long descents, before speed restrictions, and when stopping at a station, the driver must decide far in advance when to apply traction, brake, or release, so good handling depends heavily on personal experience. My employer at the time, UniTTEC, carried out this project with China Shenhua Group for coal trains on the Shuohuang Railway, as part of R&amp;D related to China's National Key Technology R&amp;D Program.</p>
+
+            <h2 class="text-xl font-bold text-blue-800 mb-2">What We Built</h2>
+            <p class="mb-4">We developed a driver advisory system: it recommends actions, while the driver stays in control of the train. The system reads gradients, curves, signals, stations, and speed limits along the line, combines them with the train's live running state, and plans a recommended speed profile. It then advises the driver to apply traction, coast, or brake, and shows this on a display in the cab. To validate the algorithms before going on board, the team also built a PC-based simulation and debugging platform that reproduces train runs in the lab.</p>
+
+            <h2 class="text-xl font-bold text-blue-800 mb-2">My Contribution</h2>
+            <p class="mb-2">I led the development of the prototype. My main work included:</p>
+            <ul class="list-disc ml-5 space-y-1 mb-4">
+                <li><strong>Simulation platform:</strong> developed the main program and user interface in C++/MFC, integrating the line-data, run-planning, and driving-advice modules. Users drag a simulated control handle to apply traction or braking and see how the train responds.</li>
+                <li><strong>Train dynamics simulation:</strong> computed acceleration and speed from traction and braking forces, basic resistance, gradients, and curves, and modelled the gradual build-up and release of the air brakes.</li>
+                <li><strong>Driving-advice module:</strong> implemented a state machine covering standby, starting, running between stations, and stopping, with handling for long steep gradients and rollback detection, and generated the instructions shown to the driver.</li>
+                <li><strong>Line data and testing:</strong> contributed to the module that parses railway line data, and wrote the software&ndash;hardware integration test specification.</li>
+            </ul>
+            <p>The project, including the prototype I led, passed the mid-term review by China's Ministry of Science and Technology.</p>
+        </article>
+
+        <!-- 中文 -->
+        <article id="zh" lang="zh-CN" class="mb-6 bg-white p-5 md:p-6 rounded-xl shadow-lg text-gray-700 leading-relaxed">
+            <h1 class="text-3xl font-bold text-gray-800">重载列车智能化操控系统</h1>
+            <p class="text-sm text-gray-500 mt-1 mb-4">2013 &ndash; 2014 &middot; 工业研发项目 &middot; 样机开发负责人、软件开发</p>
+
+            <h2 class="text-xl font-bold text-blue-800 mb-2">项目背景</h2>
+            <p class="mb-4">重载货运列车载重可达万吨，惯性大，空气制动的响应又有延迟。遇到长大下坡、限速区段或进站停车时，司机必须提前很远决定何时牵引、何时制动、何时缓解，操纵质量很大程度上取决于个人经验。本项目由我当时任职的网新公司（UniTTEC）与中国神华集团合作开展，面向朔黄铁路的运煤列车，属于国家科技支撑计划相关研发。</p>
+
+            <h2 class="text-xl font-bold text-blue-800 mb-2">项目内容</h2>
+            <p class="mb-4">我们研发的是一套司机辅助驾驶系统：它向司机提供操作建议，列车仍由司机操纵。系统读取线路的坡道、弯道、信号机、车站和限速数据，结合列车的实时运行状态，规划推荐速度曲线，再给出牵引、惰行或制动的建议，并显示在驾驶室界面上。为了在上车之前验证算法，团队还建设了一个 PC 仿真调试平台，在实验室里模拟列车运行。</p>
+
+            <h2 class="text-xl font-bold text-blue-800 mb-2">个人贡献</h2>
+            <p class="mb-2">我主导了样机的开发，主要工作包括：</p>
+            <ul class="list-disc ml-5 space-y-1 mb-4">
+                <li><strong>仿真调试平台：</strong>用 C++/MFC 开发主程序和操作界面，集成基础数据、运行规划与控车等模块。使用者可以拖动模拟手柄施加牵引力或制动力，观察列车的反应。</li>
+                <li><strong>列车动力学仿真：</strong>根据牵引与制动力、基本阻力、坡道和弯道阻力计算列车的加速度与速度，并模拟空气制动逐步建立和缓解的过程。</li>
+                <li><strong>辅助控车模块：</strong>以状态机实现待机、启动、区间运行和停车各阶段的控车逻辑，处理长大坡道、溜车判断等情况，并生成给司机的操作提示。</li>
+                <li><strong>线路数据与测试：</strong>参与线路基础数据解析模块的开发，并编写软硬件集成测试规范。</li>
+            </ul>
+            <p>项目及我主导开发的样机通过了中国科技部的中期审查。</p>
+        </article>
+
+        <footer class="text-center text-gray-500 text-sm mt-8 pt-6 border-t border-gray-300">
+            <p>&copy; 2026 Dr. Weixing Zhang. Powered by GitHub Pages.</p>
+        </footer>
+
+    </main>
+
+</body>
+</html>
