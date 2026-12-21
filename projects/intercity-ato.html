@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Automatic Train Operation (ATO) System for Intercity Railways | Dr. Weixing Zhang</title>
+    <meta name="description" content="An industrial R&amp;D project (2013–2016) on automatic train operation software for intercity railways in China: background, what the system does, and Weixing Zhang's contribution. In English and Chinese.">
+    <link rel="canonical" href="https://wilson008.github.io/projects/intercity-ato.html" />
+    <!-- 加载 Tailwind CSS 框架 -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- 全站共用样式 -->
+    <link rel="stylesheet" href="../css/site.css">
+</head>
+<body>
+
+    <!-- 左侧导航：返回主页 -->
+    <nav class="md:fixed md:left-0 md:top-0 md:h-full md:w-48 bg-white shadow-md p-4 z-50 overflow-y-auto">
+        <div class="flex flex-col items-center mb-6 pt-2 pb-4 border-b border-gray-100">
+            <a href="../index.html" aria-label="Home">
+                <img src="../figures/profile.png" alt="Mini Avatar" class="w-16 h-16 rounded-full border-2 border-blue-500 mb-2 object-cover">
+            </a>
+        </div>
+
+        <div class="flex flex-col space-y-2 text-sm font-medium">
+            <a href="../index.html#projects" class="text-gray-700 hover:text-blue-600 transition duration-150 p-2 rounded-lg hover:bg-gray-100">&larr; Selected Projects</a>
+            <a href="#en" class="text-gray-700 hover:text-blue-600 transition duration-150 p-2 rounded-lg hover:bg-gray-100">English</a>
+            <a href="#zh" lang="zh-CN" class="text-gray-700 hover:text-blue-600 transition duration-150 p-2 rounded-lg hover:bg-gray-100">中文</a>
+        </div>
+    </nav>
+
+    <main class="md:ml-48 max-w-6xl p-4 md:p-6">
+
+        <!-- English -->
+        <article id="en" class="mb-6 bg-white p-5 md:p-6 rounded-xl shadow-lg text-gray-700 leading-relaxed">
+            <img src="../figures/intercity-ato.webp" alt="Intercity train at Huihuan Railway Station" width="2000" height="1333" class="w-full md:w-80 h-auto rounded-lg mb-4 md:float-right md:ml-6">
+            <h1 class="text-3xl font-bold text-gray-800">Automatic Train Operation (ATO) System for Intercity Railways</h1>
+            <p class="text-sm text-gray-500 mt-1 mb-4">2013 &ndash; 2016 &middot; Industrial R&amp;D project &middot; Software Project Manager &amp; Developer</p>
+
+            <h2 class="text-xl font-bold text-blue-800 mb-2">Background</h2>
+            <p class="mb-4">Intercity railways in China's Pearl River Delta combine two worlds: trains run at mainline speeds under the national CTCS-2 train control system, but stop as often and as precisely as a metro. CTCS-2 supervises the train for safety, yet it does not drive it. Adding automatic train operation (ATO) on top of CTCS-2 was new in China at the time. My employer, UniTTEC, developed the ATO application software, which ran on the onboard platform of an industrial partner.</p>
+
+            <h2 class="text-xl font-bold text-blue-800 mb-2">What We Built</h2>
+            <p class="mb-4">The software drives the train from one station to the next. It takes in the operation plan, line data, and the train's position and speed, plans a target speed profile within the speed limits, and controls traction and braking to follow it. It also handles departure, running-time adjustment, precise stopping at the platform, and door control. Written in C for an embedded platform, the software had to stop the train within tens of centimetres of the target and keep to the timetable, while the partner's automatic train protection (ATP) system remained responsible for overspeed protection.</p>
+
+            <h2 class="text-xl font-bold text-blue-800 mb-2">My Contribution</h2>
+            <p class="mb-2">I managed the ATO software project and also worked on it as a developer. My main work included:</p>
+            <ul class="list-disc ml-5 space-y-1 mb-4">
+                <li><strong>Project management:</strong> planned and tracked the development, coordinated the development team, and worked with the partner on interfaces, integration, and schedules.</li>
+                <li><strong>Requirements and design:</strong> wrote the system and software requirements specifications and the software architecture design, and maintained traceability from requirements to design, code, and tests.</li>
+                <li><strong>Software development:</strong> improved and extended core functions in C, including precise stopping, operation-plan handling, the driving state machine, and the processing of trackside balise data.</li>
+                <li><strong>Integration and debugging:</strong> tested the software with the partner in their laboratory, tracing stopping and punctuality problems to our software, the platform, or the simulation environment.</li>
+                <li><strong>Safety assessment:</strong> supported development to EN 50126/50128/50129 with a SIL 2 target, and the independent assessment by Lloyd's Register.</li>
+            </ul>
+            <p>The software passed expert testing in the laboratory, and the project later passed its review in Huizhou, Guangdong.</p>
+        </article>
+
+        <!-- 中文 -->
+        <article id="zh" lang="zh-CN" class="mb-6 bg-white p-5 md:p-6 rounded-xl shadow-lg text-gray-700 leading-relaxed">
+            <h1 class="text-3xl font-bold text-gray-800">城际铁路列车自动驾驶系统（ATO）</h1>
+            <p class="text-sm text-gray-500 mt-1 mb-4">2013 &ndash; 2016 &middot; 工业研发项目 &middot; 软件项目经理、软件开发</p>
+
+            <h2 class="text-xl font-bold text-blue-800 mb-2">项目背景</h2>
+            <p class="mb-4">珠三角城际铁路兼有干线铁路和地铁的特点：列车在国家铁路 CTCS-2 级列控系统下以干线铁路的速度运行，又要像地铁一样频繁、准确地停站。CTCS-2 负责监控列车安全，但并不驾驶列车。在 CTCS-2 之上增加列车自动驾驶（ATO）功能，在当时的国内还是一项新技术。我当时任职的浙江众合机电（UniTTEC）负责研发其中的 ATO 应用软件，软件运行在合作方的车载平台上。</p>
+
+            <h2 class="text-xl font-bold text-blue-800 mb-2">项目内容</h2>
+            <p class="mb-4">这套软件负责把列车从一个车站自动开到下一个车站。它根据运行计划、线路数据以及列车的位置和速度，在限速范围内规划目标速度曲线，并控制牵引和制动来跟踪这条曲线；同时还处理发车、运行时分调整、站台精确停车和车门控制。软件用 C 语言开发，运行在嵌入式平台上，既要把停车误差控制在几十厘米以内，又要保证列车准点；超速防护则由合作方的列车自动防护系统（ATP）负责。</p>
+
+            <h2 class="text-xl font-bold text-blue-800 mb-2">个人贡献</h2>
+            <p class="mb-2">我担任 ATO 软件项目经理，同时参与软件开发，主要工作包括：</p>
+            <ul class="list-disc ml-5 space-y-1 mb-4">
+                <li><strong>项目管理：</strong>制订并跟踪开发计划，协调开发团队，与合作方对接接口、集成和进度。</li>
+                <li><strong>需求与设计：</strong>编写系统和软件需求规格书以及软件概要设计，维护从需求到设计、代码和测试的追溯关系。</li>
+                <li><strong>软件开发：</strong>用 C 语言改进和扩展核心功能，包括精确停车、运行计划处理、自动驾驶状态机和地面应答器数据处理。</li>
+                <li><strong>联调与排错：</strong>在合作方实验室开展联合调试，针对停车精度和准点问题，逐一定位原因是在我方软件、车载平台还是仿真环境。</li>
+                <li><strong>安全评估：</strong>按照 EN 50126/50128/50129 标准和 SIL 2 目标开展研发，并配合劳氏（Lloyd's Register）的独立安全评估。</li>
+            </ul>
+            <p>软件通过了实验室专家测试，项目后来也在广东惠州通过了审查。</p>
+        </article>
+
+        <footer class="text-center text-gray-500 text-sm mt-8 pt-6 border-t border-gray-300">
+            <p>&copy; 2026 Dr. Weixing Zhang. Powered by GitHub Pages.</p>
+        </footer>
+
+    </main>
+
+</body>
+</html>
