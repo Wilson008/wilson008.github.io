@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Medical Ultrasound Diagnostic Systems | Dr. Weixing Zhang</title>
+    <meta name="description" content="Industrial R&amp;D projects (2017–2019) on portable and cart-based medical ultrasound systems: background, what the systems do, and Weixing Zhang's contribution. In English and Chinese.">
+    <link rel="canonical" href="https://wilson008.github.io/projects/medical-ultrasound.html" />
+    <!-- 加载 Tailwind CSS 框架 -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- 全站共用样式 -->
+    <link rel="stylesheet" href="../css/site.css">
+</head>
+<body>
+
+    <!-- 左侧导航：返回主页 -->
+    <nav class="md:fixed md:left-0 md:top-0 md:h-full md:w-48 bg-white shadow-md p-4 z-50 overflow-y-auto">
+        <div class="flex flex-col items-center mb-6 pt-2 pb-4 border-b border-gray-100">
+            <a href="../index.html" aria-label="Home">
+                <img src="../figures/profile.png" alt="Mini Avatar" class="w-16 h-16 rounded-full border-2 border-blue-500 mb-2 object-cover">
+            </a>
+        </div>
+
+        <div class="flex flex-col space-y-2 text-sm font-medium">
+            <a href="../index.html#projects" class="text-gray-700 hover:text-blue-600 transition duration-150 p-2 rounded-lg hover:bg-gray-100">&larr; Selected Projects</a>
+            <a href="#en" class="text-gray-700 hover:text-blue-600 transition duration-150 p-2 rounded-lg hover:bg-gray-100">English</a>
+            <a href="#zh" lang="zh-CN" class="text-gray-700 hover:text-blue-600 transition duration-150 p-2 rounded-lg hover:bg-gray-100">中文</a>
+        </div>
+    </nav>
+
+    <main class="md:ml-48 max-w-6xl p-4 md:p-6">
+
+        <!-- English -->
+        <article id="en" class="mb-6 bg-white p-5 md:p-6 rounded-xl shadow-lg text-gray-700 leading-relaxed">
+            <img src="../figures/medical-ultrasound.webp" alt="Ultrasound diagnostic system on a mobile cart" width="2000" height="1125" class="w-full md:w-80 h-auto rounded-lg mb-4 md:float-right md:ml-6">
+            <h1 class="text-3xl font-bold text-gray-800">Medical Ultrasound Diagnostic Systems</h1>
+            <p class="text-sm text-gray-500 mt-1 mb-4">2017 &ndash; 2019 &middot; Industrial R&amp;D projects &middot; Project Manager &rarr; Software Team Leader</p>
+
+            <h2 class="text-xl font-bold text-blue-800 mb-2">Background</h2>
+            <p class="mb-4">Colour Doppler ultrasound lets doctors see organs and blood flow in real time, without radiation. Building such a system brings together acoustics, electronics, FPGA design, image-processing algorithms, and software, all under the strict rules that apply to medical devices. I worked at Focus &amp; Fusion Healthcare in Hangzhou, China, while the company was turning its early prototypes into marketable products.</p>
+
+            <h2 class="text-xl font-bold text-blue-800 mb-2">What We Built</h2>
+            <p class="mb-4">We developed two main products: a portable colour Doppler ultrasound system and a cart-based one. A third project, a breast ultrasound system, started shortly before I left. The software controlled the ultrasound hardware, processed and displayed images in real time in several imaging modes, and supported measurement, annotation, patient records, and the storage and replay of images. It combined a C# user interface with C++ image processing, with GPU acceleration for the core algorithms.</p>
+
+            <h2 class="text-xl font-bold text-blue-800 mb-2">My Contribution</h2>
+            <p class="mb-2">I first managed all of the company's ultrasound system projects (2017&ndash;2018) and then led the software team (2018&ndash;2019). My main work included:</p>
+            <ul class="list-disc ml-5 space-y-1 mb-4">
+                <li><strong>Project management:</strong> set release milestones and quality targets across products, and coordinated the system, algorithm, hardware, FPGA, software, and testing teams through integration and submission for testing.</li>
+                <li><strong>Software team leadership:</strong> led the development team and balanced new features, defect fixing, and architectural improvement against product deadlines.</li>
+                <li><strong>Software architecture:</strong> helped plan a new modular software structure, and was the designated design lead for its shared libraries, GPU computing modules, and system integration projects.</li>
+                <li><strong>Hands-on problem solving:</strong> traced and fixed defects in panoramic imaging across the C# and C++ layers, from saving and reloading images to redundant processing, after clarifying with a physician what users actually needed.</li>
+                <li><strong>Regulated development:</strong> worked under IEC 62304, the standard for medical device software, towards CE marking.</li>
+            </ul>
+            <p>During my time there, we passed the safety certification of the Zhejiang medical device association, and T&Uuml;V certification in Germany was under way when I left. The company has continued to develop its products since then, as its <a href="https://www.focus-fusion.com/finus70.html" target="_blank" rel="noopener" class="text-blue-500 hover:underline">Finus 70</a> system shows.</p>
+        </article>
+
+        <!-- 中文 -->
+        <article id="zh" lang="zh-CN" class="mb-6 bg-white p-5 md:p-6 rounded-xl shadow-lg text-gray-700 leading-relaxed">
+            <h1 class="text-3xl font-bold text-gray-800">医学超声诊断系统</h1>
+            <p class="text-sm text-gray-500 mt-1 mb-4">2017 &ndash; 2019 &middot; 工业研发项目 &middot; 项目经理 &rarr; 软件部经理</p>
+
+            <h2 class="text-xl font-bold text-blue-800 mb-2">项目背景</h2>
+            <p class="mb-4">彩色多普勒超声（彩超）能让医生实时看到器官和血流，而且没有辐射。研发这样一套设备，需要把声学、电子硬件、FPGA、图像处理算法和软件结合起来，还要符合医疗器械的严格要求。我当时任职于杭州的聚融医疗（Focus &amp; Fusion Healthcare），公司正处在从早期样机走向上市产品的阶段。</p>
+
+            <h2 class="text-xl font-bold text-blue-800 mb-2">项目内容</h2>
+            <p class="mb-4">我们主要研发两款产品：便携式彩超和推车式彩超。第三个项目是乳腺超声系统，在我离职前不久才启动。软件负责控制超声硬件，在多种成像模式下实时处理和显示图像，并支持测量、标注、患者信息管理以及图像的存储与回放。软件的用户界面用 C# 开发，图像处理用 C++ 开发，核心算法使用 GPU 加速。</p>
+
+            <h2 class="text-xl font-bold text-blue-800 mb-2">个人贡献</h2>
+            <p class="mb-2">我先担任项目经理，管理公司所有的超声系统研发项目（2017&ndash;2018），之后担任软件部经理，带领软件开发团队（2018&ndash;2019）。主要工作包括：</p>
+            <ul class="list-disc ml-5 space-y-1 mb-4">
+                <li><strong>项目管理：</strong>制订各产品的发布里程碑和质量目标，协调系统、算法、硬件、FPGA、软件和测试团队，推进整机集成和送检。</li>
+                <li><strong>软件团队管理：</strong>带领软件开发团队，在产品交付期限内平衡新功能开发、缺陷修复和架构改进。</li>
+                <li><strong>软件架构：</strong>参与规划新的模块化软件结构，并担任其中公共库、GPU 计算模块和系统集成工程的设计负责人。</li>
+                <li><strong>技术攻关：</strong>先与医生确认实际需求，再跨 C# 和 C++ 层定位并修复宽景成像的缺陷，包括图像保存、重新加载以及多余的重复处理。</li>
+                <li><strong>合规研发：</strong>按照医疗器械软件标准 IEC 62304 开展研发，为 CE 认证做准备。</li>
+            </ul>
+            <p>我任职期间，我们通过了浙江省医疗器械协会的安全认证；我离职时，德国 T&Uuml;V 认证仍在进行中。此后公司的产品持续升级，<a href="https://www.focus-fusion.com/finus70.html" target="_blank" rel="noopener" class="text-blue-500 hover:underline">Finus 70</a> 就是其中之一。</p>
+        </article>
+
+        <footer class="text-center text-gray-500 text-sm mt-8 pt-6 border-t border-gray-300">
+            <p>&copy; 2026 Dr. Weixing Zhang. Powered by GitHub Pages.</p>
+        </footer>
+
+    </main>
+
+</body>
+</html>
