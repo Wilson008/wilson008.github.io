@@ -29,6 +29,8 @@ const AUTHOR_LINKS = {
     'Bowen Jiang': 'https://ingridjiang.github.io/',
     'Vincenzo Scotti': 'https://vincenzo-scotti.github.io/index.html',
     'Jan-Philipp Steghöfer': 'https://jpsteghofer.net/',
+    'Regina Hebig': 'https://se.informatik.uni-rostock.de/team/lehrstuhlinhaber/prof-dr-rer-nat-regina-hebig/',
+    'Anne Koziolek': 'https://mcse.kastel.kit.edu/staff_anne_koziolek.php',
 };
 
 // 主页 News & Updates 显示的条数
