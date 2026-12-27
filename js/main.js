@@ -68,7 +68,7 @@ function renderPublication(p) {
     }
     if (p.bibtex) {
         parts.push(`<details class="inline ml-2">
-            <summary class="text-sm italic text-blue-600 hover:underline cursor-pointer inline">BibTeX</summary>
+            <summary class="link-color text-sm italic hover:underline cursor-pointer inline">BibTeX</summary>
             <pre class="mt-2 p-3 bg-gray-100 rounded text-xs text-gray-800 overflow-x-auto whitespace-pre-wrap">${escapeHtml(p.bibtex)}</pre>
         </details>`);
     }

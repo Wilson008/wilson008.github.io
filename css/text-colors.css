@@ -1,0 +1,27 @@
+/* 全站文字颜色（所有页面共用）：普通文字一律黑色，有超链接的文字一律深蓝色。
+   用 !important 统一覆盖页面和 js/main.js 里的 Tailwind text-* 颜色类，
+   要改颜色只需改这两个变量。 */
+:root {
+    --text-color: #000000;
+    --link-color: #00408a;
+}
+body,
+body * {
+    color: var(--text-color) !important;
+}
+/* 特例：不是超链接但也要显示深蓝的文字（邮箱地址、BibTeX 开关），加 class="link-color" */
+a[href],
+a[href] *,
+.link-color {
+    color: var(--link-color) !important;
+}
+/* 原来是蓝底白字的链接按钮：改为白底深蓝边框，保证深蓝文字看得清 */
+a.bg-blue-500,
+a.bg-blue-700 {
+    background-color: #ffffff !important;
+    border: 2px solid var(--link-color);
+}
+a.bg-blue-500:hover,
+a.bg-blue-700:hover {
+    background-color: #eff6ff !important;
+}
