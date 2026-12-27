@@ -22,6 +22,15 @@
 
 const SELF_NAME = 'Weixing Zhang';
 
+// 合作者个人主页：论文列表里出现这些名字时自动加上链接（名字需与 publications.json 中一致）
+const AUTHOR_LINKS = {
+    'Daniel Strüber': 'https://www.danielstrueber.de/',
+    'Yuhong Fu': 'https://aries-fu.github.io/',
+    'Bowen Jiang': 'https://ingridjiang.github.io/',
+    'Vincenzo Scotti': 'https://vincenzo-scotti.github.io/index.html',
+    'Jan-Philipp Steghöfer': 'https://jpsteghofer.net/',
+};
+
 // 主页 News & Updates 显示的条数
 const HOME_NEWS_LIMIT = 10;
 
@@ -45,6 +54,9 @@ function renderAuthor(name) {
     if (name.endsWith('*')) {
         name = name.slice(0, -1);
         star = '<sup>*</sup>';
+    }
+    if (AUTHOR_LINKS[name]) {
+        return `<a href="${AUTHOR_LINKS[name]}" target="_blank" rel="noopener noreferrer" class="text-blue-600 hover:underline">${escapeHtml(name)}</a>${star}`;
     }
     const html = escapeHtml(name) + star;
     return name === SELF_NAME ? `<span class="font-bold text-gray-900">${html}</span>` : html;
