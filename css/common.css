@@ -25,3 +25,28 @@ a.bg-blue-500:hover,
 a.bg-blue-700:hover {
     background-color: #eff6ff !important;
 }
+
+/* 全站字号：浏览器默认 16px，这里缩小一号。Tailwind 的字号和间距都按 rem 计算，会一起缩小 */
+html {
+    font-size: 15px;
+}
+/* 内容区最大宽度保持原来的 1152px，不随字号变窄 */
+main.max-w-6xl {
+    max-width: 1152px;
+}
+/* 板块内文字与边框的距离（原来约 24px），以及 Projects 里小卡片的内边距（原来 20px） */
+main .rounded-xl,
+main .profile-sidebar {
+    padding: 14px;
+}
+main .shadow-inner {
+    padding: 12px;
+}
+/* 论文页整页就是一个板块（原来 32px） */
+body.shadow-xl {
+    padding: 20px;
+}
+/* 时间线最后一条不再额外留白，板块底部边距与其他板块一致 */
+main .timeline-item:last-child {
+    margin-bottom: 0;
+}
