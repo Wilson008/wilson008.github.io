@@ -263,5 +263,24 @@
     "url": "https://link.springer.com/article/10.1007/S10270-022-01010-3",
     "venue": "Software and Systems Modeling 22, no. 1 (2023): 415-447.",
     "color": "purple"
+  },
+
+  {
+    "year": 2013,
+    "tag": "Master's Thesis 2013",
+    "authors": ["Weixing Zhang"],
+    "title": "Research on Novel Train Driving System and Its Application in CBTC Debugging Support Environment",
+    "url": "https://oversea.cnki.net/KCMS/detail/detail.aspx?dbcode=CMFD&dbname=CMFD2013&filename=1013279224.nh&uniplatform=OVERSEA&language=EN",
+    "venue": "Beijing Jiaotong University, China (in Chinese)",
+    "color": "green"
+  },
+  {
+    "year": 2013,
+    "tag": "RCA 2013",
+    "authors": ["Weixing Zhang"],
+    "title": "Research of Visible Debugging Technology for Urban Transit",
+    "url": "http://tljsjyy.xml-journal.net/article/id/945",
+    "venue": "Railway Computer Application (RCA), Volume 22, no. 2 (2013): 65-68. (in Chinese)",
+    "color": "purple"
   }
 ]
