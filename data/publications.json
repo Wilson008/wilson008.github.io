@@ -271,7 +271,7 @@
     "authors": ["Weixing Zhang"],
     "title": "Design and Implementation of an Intelligent Driver Advisory System for Heavy-Haul Trains",
     "url": "https://doi.org/10.5281/zenodo.25733937",
-    "venue": "Zenodo, DOI: 10.5281/zenodo.25733937. Written in 2014, released publicly in 2026.",
+    "venue": "Zenodo, DOI: 10.5281/zenodo.25733937, 2014.",
     "bibtex": "@techreport{zhang2014heavyhaul,\n  author      = {Zhang, Weixing},\n  title       = {Design and Implementation of an Intelligent Driver Advisory System for Heavy-Haul Trains},\n  type        = {Technical Report},\n  institution = {Zenodo},\n  year        = {2014},\n  month       = dec,\n  doi         = {10.5281/zenodo.25733937},\n  url         = {https://doi.org/10.5281/zenodo.25733937},\n  note        = {Released publicly on Zenodo in 2026}\n}",
     "color": "green"
   },
